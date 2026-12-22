@@ -1,7 +1,7 @@
 # Using bounded/http
 
 Use the exported `bounded_http` module to embed the framework in a Zig application.
-Use exact Zig 0.17.0, as specified by [.zig-version](../.zig-version).
+Use exact Zig 0.17.1, as specified by [.zig-version](../.zig-version).
 The framework has Linux, macOS, and Windows transport adapters.
 The [Windows receipt](../reports/2026-09-06-windows-iocp.md) records native verification and its exclusions.
 
@@ -25,7 +25,7 @@ zig build -Doptimize=safe
 ./zig-out/bin/bounded-http --port 8080 --connections 128 --shards 1
 ```
 
-The version command must print `0.17.0`.
+The version command must print `0.17.1`.
 ReleaseSafe preserves assertions and runtime safety checks.
 The project also supports Debug.
 The build rejects ReleaseFast and ReleaseSmall.
@@ -40,7 +40,7 @@ Windows defaults to one shard.
 Use `--shards 3` to select three independent IOCP owners with one bounded socket distributor.
 Only inline execution supports multiple shards.
 The [handoff guide](ARCHITECTURE.md#windows-socket-handoff) explains ownership, resource bounds, and shutdown.
-Use native x64 Zig 0.17.0 for the maintained Windows gate.
+Use native x64 Zig 0.17.1 for the maintained Windows gate.
 
 The server prints `READY` to stderr after preparing its resources.
 Request `/plaintext` for the fixed 13-byte `Hello, World!` response.

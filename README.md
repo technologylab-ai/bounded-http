@@ -4,7 +4,7 @@
 
 **Fast by design. Explicit about limits.**
 
-An experimental HTTP/1.1 framework and reference server for **Zig 0.17.0**, built on **native event-driven networking**.
+An experimental HTTP/1.1 framework and reference server for **Zig 0.17.1**, built on **native event-driven networking**.
 
 | Platform | Native backend | Network progress |
 | --- | --- | --- |
@@ -85,7 +85,7 @@ Linux shard listeners and the Windows acceptor receive the same configured addre
 
 See the [architecture guide](docs/ARCHITECTURE.md#windows-socket-handoff) and [native shard receipt](reports/2026-09-06-windows-shards.md).
 
-The version must print `0.17.0`. The server prints `READY` to stderr after
+The version must print `0.17.1`. The server prints `READY` to stderr after
 startup. Linux and macOS accept SIGINT or SIGTERM; Windows consoles accept Ctrl-C or Ctrl-Break.
 `--duration-ms 30000` requests
 shutdown after a finite run. `--port 0` asks the OS for an available
