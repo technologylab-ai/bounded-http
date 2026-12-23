@@ -2,7 +2,7 @@
 
 This reproducer preserves the September 2026 Zig 0.16.0 comparison pins.
 Use an archived engine commit whose `.zig-version` matches `pins.json`.
-The current engine targets Zig 0.17.0; these historical preparation inputs
+The current engine targets Zig 0.17.1; these historical preparation inputs
 do not qualify its performance and must be ported separately before a new comparison.
 
 `prepare.py` downloads pinned primary sources and package artifacts, verifies their

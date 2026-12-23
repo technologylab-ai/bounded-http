@@ -89,8 +89,8 @@ def main():
 
     try:
         expected = (ROOT / '.zig-version').read_text().strip()
-        require(expected == '0.17.0' and capture(['zig', 'version']) == expected,
-                'Use exactly the repository Zig 0.17.0 release')
+        require(expected == '0.17.1' and capture(['zig', 'version']) == expected,
+                'Use exactly the repository Zig 0.17.1 release')
         receipt['zig_version'] = expected
         receipt['repository_commit'] = capture(['git', 'rev-parse', 'HEAD'])
         receipt['input_status'] = capture(['git', 'status', '--porcelain=v1', '--untracked-files=all'])
